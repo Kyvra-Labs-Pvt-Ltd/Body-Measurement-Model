@@ -1,0 +1,19 @@
+{
+    "timestamp": "2025-10-28T13:19:16.760055",
+    "video_source": "sample3.mp4",
+    "measurements": {
+        "chest": 154.03,
+        "stomach": 132.66,
+        "waist": 143.28,
+        "seat": 79.51,
+        "left_bicep": 78.65,
+        "right_bicep": 78.65,
+        "left_forearm": 46.21,
+        "right_forearm": 46.21,
+        "left_thigh": 44.71,
+        "right_thigh": 44.71,
+        "left_calf": 35.3,
+        "right_calf": 35.3,
+        "surface_area": 91717.29
+    }
+}

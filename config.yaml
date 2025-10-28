@@ -1,0 +1,36 @@
+# vSLAM-py Configuration File
+# Camera intrinsics (calibrate for your device; units in pixels)
+camera_intrinsics:
+  fx: 800.0  # Focal length x
+  fy: 800.0  # Focal length y
+  cx: 640.0  # Principal point x (half of image width for 1280x720)
+  cy: 360.0  # Principal point y (half of image height)
+  k1: 0.0    # Radial distortion coefficient 1
+  k2: 0.0    # Radial distortion coefficient 2
+  p1: 0.0    # Tangential distortion coefficient 1
+  p2: 0.0    # Tangential distortion coefficient 2
+
+# SLAM processing settings
+slam_settings:
+  num_features: 1000  # Number of ORB features to detect per frame
+  scale_factor: 1.2   # Pyramid scale factor for feature detection
+  num_levels: 8       # Number of pyramid levels
+  ini_th_fast: 20     # Initial FAST threshold
+  min_th_fast: 7      # Minimum FAST threshold
+  matcher_threshold: 50  # Hamming distance threshold for feature matching
+  enable_loop_closure: true  # Enable loop closure for better mapping
+  loop_closure_threshold: 0.1  # Similarity threshold for loop detection
+
+# Processing options
+processing:
+  frame_rate: 1.0     # Frames per second to process (for video input)
+  depth_estimation: true  # Enable depth estimation from stereo/motion
+  point_cloud_resolution: 0.01  # Voxel size for downsampling point cloud (in meters)
+  output_pointcloud: true  # Generate and save point cloud after processing
+  debug_visualization: false  # Enable OpenCV visualization during SLAM (set to true for debugging)
+
+# Advanced settings (optional, for fine-tuning)
+advanced:
+  max_frames: 1000    # Maximum frames to process (to avoid memory issues)
+  bundle_adjustment: true  # Enable bundle adjustment for optimization
+  keyframe_threshold: 0.5  # Minimum distance for new keyframe (in meters)
